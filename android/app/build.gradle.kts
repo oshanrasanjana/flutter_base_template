@@ -13,7 +13,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.DreamTech.finance"
+    namespace = "com.DreamTech"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
@@ -24,7 +24,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.DreamTech.finance"
+        applicationId = "com.DreamTech"
         minSdk = 24
         targetSdk = 36
         versionCode = flutter.versionCode
